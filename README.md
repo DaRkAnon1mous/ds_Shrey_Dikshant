@@ -48,28 +48,21 @@ Using real trading data from Hyperliquid and the Bitcoin Fear & Greed Index, I a
 
 ## 📊 Key Findings
 
-> **Note**: Update these after running your analysis!
+MAIN FINDING: SENTIMENT IMPACT
+-------------------------------
+Average P&L during Fear: $54.2904
+Average P&L during Greed: $42.7436
+Statistical significance: NO (p>=0.05)
 
-### Does Sentiment Matter?
-- Analyzed X,XXX trades with sentiment data
-- Average P&L during Fear: $X.XX
-- Average P&L during Greed: $X.XX
-- **Conclusion**: [Significant/Not significant] difference found
+TRADER ANALYSIS
+---------------
+90.6% of traders are profitable
+Identified 5 trader categories: High Performer, Consistent Winner, Average, Casual, Heavy Loser
 
-### Trader Success Rate
-- XX% of traders are profitable overall
-- High Performers show average win rates of XX%
-
-### Best Times to Trade
-- Best hour: XX:00
-- Best day: [Day of week]
-
-### Top Coins
-1. [Coin 1]
-2. [Coin 2]  
-3. [Coin 3]
-4. [Coin 4]
-5. [Coin 5]
+TOP PERFORMING ASSETS
+---------------------
+Top 5 coins analyzed: BTC, HYPE, SOL, ETH, @107
+Performance varies significantly based on market sentiment
 
 ---
 
@@ -116,7 +109,7 @@ ds/
 
 ### Option 1: Google Colab (Easiest!)
 
-1. **Click here to open in Colab:** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)]([COLAB_LINK_HERE](https://colab.research.google.com/drive/1XjpIB0rRJWufHaYNP_jnqFL0v3gKF7nD?usp=sharing))
+1. **Click here to open in Colab:** [Notebook](https://colab.research.google.com/drive/1XjpIB0rRJWufHaYNP_jnqFL0v3gKF7nD?usp=sharing)
 
 2. **Upload your data files:**
    - Click the folder icon on the left
@@ -231,8 +224,6 @@ If I had more time, I would:
 
 **Shrey Dikshant**
 - Email: shreydikshant@gmail.com
-- LinkedIn: 
-- GitHub: 
 
 ---
 

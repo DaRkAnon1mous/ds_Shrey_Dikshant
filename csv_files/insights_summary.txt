@@ -1,0 +1,47 @@
+
+BITCOIN TRADING SENTIMENT ANALYSIS - KEY INSIGHTS
+==================================================
+
+PROJECT OVERVIEW
+----------------
+Analyzed 32 traders across 211,224 transactions
+Total trading volume: $1,191,187,442.46
+Net profit/loss across all trades: $10,296,958.94
+
+MAIN FINDING: SENTIMENT IMPACT
+-------------------------------
+Average P&L during Fear: $54.2904
+Average P&L during Greed: $42.7436
+Statistical significance: NO (p>=0.05)
+
+TRADER ANALYSIS
+---------------
+90.6% of traders are profitable
+Identified 5 trader categories: High Performer, Consistent Winner, Average, Casual, Heavy Loser
+
+TOP PERFORMING ASSETS
+---------------------
+Top 5 coins analyzed: BTC, HYPE, SOL, ETH, @107
+Performance varies significantly based on market sentiment
+
+TIMING INSIGHTS
+---------------
+Best hour to trade: 12:00
+Best day to trade: Saturday
+
+RECOMMENDATIONS
+---------------
+1. Sentiment does not significantly impact performance
+2. Study successful trader patterns - High Performer traders perform best
+3. Focus on high-performing coins from the top 5
+4. Consider timing trades around hour 12 and on Saturday
+
+METHODOLOGY
+-----------
+- Data cleaning and preprocessing
+- Statistical analysis (t-tests for significance)
+- Comparative analysis across sentiments
+- Trader segmentation and categorization
+- Time-series analysis for patterns
+
+Generated on: 2026-01-09 10:22:44

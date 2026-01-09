@@ -1,0 +1,2 @@
+total_traders,total_trades,total_volume_usd,total_pnl,profitable_traders_pct,avg_pnl_per_trade,fear_avg_pnl,greed_avg_pnl,sentiment_pvalue,best_hour,best_day
+32,211224,1191187442.4600003,10296958.943436,90.625,48.74900079269401,54.2903996254993,42.74355948851957,0.06415196288057486,12,Saturday
